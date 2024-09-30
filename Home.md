@@ -7,4 +7,4 @@ This is documentation for said tool.
 > **Note:**  
 > This wiki is still incomplete. 
 
-[Getting Started](Getting%20Started.md)
+[Getting Started](./Getting%20Started.md)
