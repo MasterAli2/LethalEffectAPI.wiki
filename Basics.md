@@ -37,7 +37,7 @@ Heres a table of every member of `BaseEffect` and their use:
 ## Variables
 | Type | Name | Description |
 | ---- | ------ | ----------- |
-| EffectExec[^1] | EffectExecution | Where the logic is executed |
+| EffectExec | EffectExecution | Where the logic is executed |
 | ulong | ID | The ID used by the networking |
 | float | effectDestructionTimer | How much time the effect has left |
 | float | effectDestruction | How much time the effect has |
@@ -45,11 +45,15 @@ Heres a table of every member of `BaseEffect` and their use:
 | GameObject | Target | The target of the effect |
 | float | effectIntervalTimer | How long before `DoEffectInterval()`
 | float | effectInterval | How long is each interval period?
-| NetworkObject | networkObject[^2] [^3] | The Target's NetworkObject
+| NetworkObject | networkObject | The Target's NetworkObject
 
 > **Note:**  
 > Almost all variables are Read-only but have a protected counterpart which can be accessed by `_[nameOfVar]`.
 > All important variables are explained in-depth later on.
+>
+> EffectExec is an Enum.
+> networkObject might be null.
+> networkObject is Read-Only.
 
 ### `ulong ID`
 A thing you MUST do is defining `ID` in your effect class, this variable is used to identify your effect when it is transmited over an RPC.   
@@ -80,6 +84,7 @@ public override ulong ID => 12345678910uL;
 > **Note:**  
 > Some functions have specific instructions when being overriden.  
 > All important functions are explained in-depth later on.
+
 
 
 
@@ -117,7 +122,7 @@ When you call its base function it triggers the destruction so if you want to pr
 ### Edge cases
 A few edge cases exist surrounding functions.
 
-One of them being if you have a function that can be called when the effect is disabled[^4] you need to add the following:
+One of them being if you have a function that can be called when the effect is disabled you need to add the following:
 
 ```cs
 public void ExampleFunction()
@@ -138,13 +143,3 @@ Obviously this does not apply to some functions such as `OnEnable()`, `OnDisable
 
 Another edge case is that `OnEnable()` and `OnDisable()` are virtual (for debug reasons) therefor you must override them and call its base function.
 
-
-
-
-[^1]: Is an Enum.   
-
-[^2]: Might be null.    
-
-[^3]: Read-only value.   
-
-[^4]: Example: Unity Messages       
