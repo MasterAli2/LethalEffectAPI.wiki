@@ -11,4 +11,4 @@ public class ExampleMod : BaseUnityPlugin
 I also recommend to use something like [Lobby Compatibility](https://github.com/MaxWasUnavailable/LobbyCompatibility) to make sure all clients have the mod since if not the effects wont sync across client and it might break functionality of your mod and possibly other mods. 
 
 
-[Basics](./Basics.md)
+[Basics](https://github.com/MasterAli2/LethalEffectAPI/wiki/Basics)
