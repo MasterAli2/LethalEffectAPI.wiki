@@ -142,6 +142,9 @@ Another edge case is that `OnEnable()` and `OnDisable()` are virtual (for debug 
 
 
 [^1]: Is an Enum.
+
 [^2]: Might be null.
+
 [^3]: Read-only value.
+
 [^4]: Example: Unity Message
