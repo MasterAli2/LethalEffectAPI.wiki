@@ -1,0 +1,3 @@
+- [Home](https://github.com/MasterAli2/LethalEffectAPI/wiki/Home)
+- [Getting Started](https://github.com/MasterAli2/LethalEffectAPI/wiki/Getting-Started)
+- [Basics](https://github.com/MasterAli2/LethalEffectAPI/wiki/Basics)
